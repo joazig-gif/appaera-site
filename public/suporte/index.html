@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Suporte — Aera</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    :root{--bg:#031425;--surface:#0b1d2d;--surface2:#1a2b3c;--green:#b7ccb9;--gold:#e9c176;--clarity:#d2e4fb;--muted:rgba(210,228,251,.55)}
+    body{background:var(--bg);color:var(--clarity);font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.7}
+    nav{padding:20px 48px;border-bottom:1px solid rgba(183,204,185,.08);display:flex;align-items:center;justify-content:space-between}
+    nav a{color:var(--clarity);text-decoration:none;font-weight:600;font-size:18px}
+    nav span{font-size:13px;color:var(--muted)}
+    .container{max-width:760px;margin:0 auto;padding:64px 24px 96px}
+    .label{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);margin-bottom:12px}
+    h1{font-size:40px;font-weight:700;letter-spacing:-1px;line-height:1.15;margin-bottom:16px}
+    .sub{font-size:18px;color:var(--muted);margin-bottom:56px}
+    h2{font-size:18px;font-weight:600;color:var(--clarity);margin:40px 0 16px}
+    .faq{display:flex;flex-direction:column;gap:12px;margin-bottom:48px}
+    .faq-item{background:var(--surface);border:1px solid rgba(183,204,185,.08);border-radius:14px;overflow:hidden}
+    .faq-q{padding:18px 22px;font-size:15px;font-weight:500;color:var(--clarity);cursor:pointer;display:flex;justify-content:space-between;align-items:center}
+    .faq-q::after{content:'＋';color:var(--green);font-size:18px;flex-shrink:0;margin-left:12px}
+    .faq-a{padding:0 22px 18px;font-size:14px;color:var(--muted);line-height:1.65}
+    .contact-card{background:var(--surface);border:1px solid rgba(183,204,185,.12);border-radius:20px;padding:40px;display:flex;flex-direction:column;gap:16px;align-items:flex-start}
+    .contact-card h3{font-size:22px;font-weight:700}
+    .contact-card p{font-size:14px;color:var(--muted)}
+    .btn{display:inline-flex;align-items:center;gap:8px;background:var(--green);color:var(--bg);padding:14px 28px;border-radius:100px;font-size:15px;font-weight:600;text-decoration:none}
+    .sos{background:rgba(183,204,185,.06);border:1px solid rgba(183,204,185,.12);border-radius:16px;padding:24px 28px;display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-top:48px}
+    .sos strong{color:var(--green);font-size:16px;display:block;margin-bottom:4px}
+    .sos p{font-size:14px;color:var(--muted);flex:1;min-width:200px}
+    .sos a{background:var(--green);color:var(--bg);padding:10px 24px;border-radius:100px;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap}
+    footer{border-top:1px solid rgba(183,204,185,.08);padding:32px 24px;text-align:center;font-size:13px;color:var(--muted)}
+    footer a{color:var(--green)}
+    @media(max-width:600px){nav{padding:16px 20px}h1{font-size:30px}}
+  </style>
+</head>
+<body>
+<nav>
+  <a href="/">Aera</a>
+  <span>Suporte</span>
+</nav>
+
+<div class="container">
+  <div class="label">Suporte</div>
+  <h1>Como podemos ajudar?</h1>
+  <p class="sub">Encontre respostas ou fale diretamente com a gente.</p>
+
+  <h2>Perguntas frequentes</h2>
+  <div class="faq">
+    <div class="faq-item">
+      <div class="faq-q">O Aera é gratuito?</div>
+      <div class="faq-a">Sim. O check-in diário, o diário emocional e os insights básicos são gratuitos para sempre. O Aera+ (trilha completa de 8 semanas + insights avançados) é pago — R$ 19,90/mês ou R$ 149,90/ano.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Meus dados são privados?</div>
+      <div class="faq-a">Sim. Todos os seus dados emocionais são criptografados com AES-256. Ninguém — nem nossa equipe — tem acesso ao conteúdo das suas reflexões. Você pode exportar ou deletar tudo a qualquer momento.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Como cancelo o Aera+?</div>
+      <div class="faq-a">Pelo próprio app: Perfil → Assinatura → Cancelar. Ou diretamente nas configurações da App Store (iOS) ou Google Play (Android). O acesso premium continua até o fim do período pago.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Como restauro minhas compras?</div>
+      <div class="faq-a">Vá em Perfil → Assinatura → Restaurar compras. Certifique-se de estar logado com a mesma conta Apple/Google usada na compra original.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Posso usar em múltiplos dispositivos?</div>
+      <div class="faq-a">Sim. Basta fazer login com o mesmo e-mail. Seus dados sincronizam automaticamente.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">O app funciona offline?</div>
+      <div class="faq-a">Parcialmente. Você pode visualizar dados já carregados sem internet. O check-in e as sessões precisam de conexão para sincronizar.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Como exporto meus dados?</div>
+      <div class="faq-a">Vá em Perfil → Privacidade → Exportar meus dados. Você receberá um arquivo com todos os seus check-ins, sessões e reflexões em formato legível.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Como excluo minha conta?</div>
+      <div class="faq-a">Vá em Perfil → Excluir conta. A exclusão é permanente e remove todos os seus dados em até 30 dias, conforme a LGPD.</div>
+    </div>
+  </div>
+
+  <h2>Fale com a gente</h2>
+  <div class="contact-card">
+    <h3>Não encontrou o que precisava?</h3>
+    <p>Nossa equipe responde em até 48 horas úteis. Descreva o problema com o máximo de detalhes possível.</p>
+    <a href="mailto:contato@appaera.com" class="btn">✉ contato@appaera.com</a>
+    <p style="font-size:13px;margin-top:8px">Inclua: dispositivo, versão do app e descrição do problema.</p>
+  </div>
+
+  <div class="sos">
+    <div>
+      <strong>Precisa de ajuda emocional agora?</strong>
+      <p>O CVV (Centro de Valorização da Vida) atende 24h por dia, 7 dias por semana, de forma gratuita e sigilosa.</p>
+    </div>
+    <a href="tel:188">Ligar 188</a>
+  </div>
+</div>
+
+<footer>
+  © 2026 HIMPERYO — CNPJ 50.204.912/0001-53 &nbsp;·&nbsp;
+  <a href="/">appaera.com</a> &nbsp;·&nbsp;
+  <a href="/privacidade">Privacidade</a> &nbsp;·&nbsp;
+  <a href="/termos">Termos</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aera — Seu santuário emocional</title>
+  <meta name="description" content="Check-ins emocionais diários, sessões guiadas baseadas em TCC e insights sobre seus padrões. Seu companheiro de bem-estar emocional." />
+  <meta property="og:title" content="Aera — Seu santuário emocional" />
+  <meta property="og:description" content="Seu tempo emocional importa. Cuide da sua saúde emocional em 8 semanas." />
+  <meta property="og:url" content="https://appaera.com" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:       #031425;
+      --surface:  #0b1d2d;
+      --surface2: #1a2b3c;
+      --surface3: #253648;
+      --green:    #b7ccb9;
+      --gold:     #e9c176;
+      --clarity:  #d2e4fb;
+      --muted:    rgba(210,228,251,.55);
+      --margin:   24px;
+      --r:        Inter, sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--clarity);
+      font-family: var(--r);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 20px 48px;
+      background: rgba(3,20,37,.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(183,204,185,.08);
+    }
+    .nav-logo { font-size: 22px; font-weight: 700; color: var(--clarity); letter-spacing: -.3px; }
+    .nav-links { display: flex; gap: 32px; }
+    .nav-links a { font-size: 14px; color: var(--muted); text-decoration: none; transition: color .2s; }
+    .nav-links a:hover { color: var(--clarity); }
+    .nav-cta {
+      background: var(--green); color: var(--bg); padding: 10px 22px;
+      border-radius: 100px; font-size: 14px; font-weight: 600;
+      text-decoration: none; transition: opacity .2s;
+    }
+    .nav-cta:hover { opacity: .85; }
+
+    /* ── HERO ── */
+    .hero {
+      min-height: 100vh; display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      padding: 120px var(--margin) 80px;
+      text-align: center; position: relative; overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute; top: 20%; left: 50%; transform: translateX(-50%);
+      width: 600px; height: 600px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(183,204,185,.06) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(183,204,185,.08); border: 1px solid rgba(183,204,185,.18);
+      padding: 6px 14px; border-radius: 100px;
+      font-size: 12px; color: var(--green); letter-spacing: .8px; text-transform: uppercase;
+      margin-bottom: 32px;
+    }
+    .hero-badge span { width: 6px; height: 6px; background: var(--green); border-radius: 50%; }
+    h1 {
+      font-size: clamp(48px, 8vw, 88px); font-weight: 700;
+      line-height: 1.05; letter-spacing: -2px;
+      color: var(--clarity); max-width: 800px;
+    }
+    h1 em { font-style: normal; color: var(--green); }
+    .hero-sub {
+      margin-top: 24px; font-size: clamp(16px, 2vw, 20px);
+      color: var(--muted); max-width: 520px; line-height: 1.65;
+    }
+    .hero-actions { display: flex; gap: 16px; margin-top: 48px; flex-wrap: wrap; justify-content: center; }
+    .btn-primary {
+      background: var(--green); color: var(--bg); padding: 16px 32px;
+      border-radius: 100px; font-size: 16px; font-weight: 600;
+      text-decoration: none; transition: opacity .2s; display: inline-flex; align-items: center; gap: 8px;
+    }
+    .btn-primary:hover { opacity: .85; }
+    .btn-ghost {
+      border: 1px solid rgba(183,204,185,.25); color: var(--clarity);
+      padding: 16px 32px; border-radius: 100px; font-size: 16px;
+      text-decoration: none; transition: border-color .2s;
+    }
+    .btn-ghost:hover { border-color: rgba(183,204,185,.5); }
+    .store-badges { display: flex; gap: 12px; margin-top: 24px; flex-wrap: wrap; justify-content: center; }
+    .store-badge {
+      display: flex; align-items: center; gap: 10px;
+      background: var(--surface); border: 1px solid rgba(183,204,185,.12);
+      padding: 12px 20px; border-radius: 12px;
+      font-size: 13px; color: var(--muted); text-decoration: none;
+    }
+    .store-badge strong { color: var(--clarity); font-size: 15px; display: block; }
+
+    /* ── FEATURES ── */
+    .section { padding: 96px var(--margin); max-width: 1100px; margin: 0 auto; }
+    .section-label {
+      font-size: 12px; letter-spacing: 2px; text-transform: uppercase;
+      color: var(--green); margin-bottom: 16px;
+    }
+    h2 { font-size: clamp(32px, 5vw, 52px); font-weight: 700; line-height: 1.15; letter-spacing: -1px; }
+    h2 + p { margin-top: 16px; color: var(--muted); font-size: 18px; line-height: 1.65; max-width: 560px; }
+
+    .features-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px; margin-top: 56px;
+    }
+    .feature-card {
+      background: var(--surface); border: 1px solid rgba(183,204,185,.08);
+      border-radius: 20px; padding: 32px;
+      transition: border-color .25s, transform .25s;
+    }
+    .feature-card:hover { border-color: rgba(183,204,185,.2); transform: translateY(-2px); }
+    .feature-icon {
+      width: 44px; height: 44px; border-radius: 12px;
+      background: rgba(183,204,185,.1); display: flex; align-items: center;
+      justify-content: center; font-size: 22px; margin-bottom: 20px;
+    }
+    .feature-card h3 { font-size: 18px; font-weight: 600; color: var(--clarity); margin-bottom: 10px; }
+    .feature-card p { font-size: 14px; color: var(--muted); line-height: 1.6; }
+
+    /* ── HOW IT WORKS ── */
+    .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px; margin-top: 56px; }
+    .step { position: relative; }
+    .step-num {
+      font-size: 12px; letter-spacing: 2px; color: var(--gold);
+      text-transform: uppercase; margin-bottom: 12px;
+    }
+    .step h3 { font-size: 20px; font-weight: 600; margin-bottom: 10px; }
+    .step p { font-size: 14px; color: var(--muted); line-height: 1.6; }
+
+    /* ── PREMIUM ── */
+    .premium-card {
+      background: linear-gradient(135deg, var(--surface2) 0%, var(--surface) 100%);
+      border: 1px solid rgba(233,193,118,.2); border-radius: 24px;
+      padding: 56px; margin-top: 56px; display: grid;
+      grid-template-columns: 1fr 1fr; gap: 48px; align-items: center;
+    }
+    @media(max-width:700px){ .premium-card { grid-template-columns:1fr; padding:36px; } }
+    .premium-title { font-size: 36px; font-weight: 700; color: var(--clarity); }
+    .premium-title span { color: var(--gold); }
+    .premium-desc { font-size: 16px; color: var(--muted); line-height: 1.65; margin-top: 16px; }
+    .premium-list { list-style: none; margin-top: 32px; }
+    .premium-list li { padding: 8px 0; font-size: 15px; color: var(--clarity);
+      display: flex; align-items: center; gap: 10px; border-bottom: 1px solid rgba(183,204,185,.06); }
+    .premium-list li::before { content: '✓'; color: var(--gold); font-weight: 700; flex-shrink: 0; }
+    .plans { display: flex; flex-direction: column; gap: 16px; }
+    .plan {
+      background: var(--surface3); border-radius: 16px; padding: 24px;
+      border: 1px solid rgba(183,204,185,.08);
+    }
+    .plan.featured { border-color: rgba(233,193,118,.35); }
+    .plan-label { font-size: 11px; letter-spacing: 1.5px; color: var(--muted); text-transform: uppercase; }
+    .plan-price { font-size: 28px; font-weight: 700; color: var(--clarity); margin: 6px 0 4px; }
+    .plan-price span { font-size: 14px; font-weight: 400; color: var(--muted); }
+    .plan-savings { font-size: 12px; color: var(--gold); }
+    .btn-plan {
+      display: block; margin-top: 16px; text-align: center;
+      background: var(--green); color: var(--bg); padding: 12px;
+      border-radius: 100px; font-size: 14px; font-weight: 600;
+      text-decoration: none;
+    }
+
+    /* ── SAFETY ── */
+    .safety-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px; margin-top: 48px;
+    }
+    .safety-item {
+      background: var(--surface); border: 1px solid rgba(183,204,185,.08);
+      border-radius: 16px; padding: 24px;
+    }
+    .safety-item h4 { font-size: 15px; font-weight: 600; margin-bottom: 8px; }
+    .safety-item p { font-size: 13px; color: var(--muted); line-height: 1.55; }
+
+    /* ── FOOTER ── */
+    footer {
+      border-top: 1px solid rgba(183,204,185,.08);
+      padding: 48px;
+      display: flex; flex-wrap: wrap; gap: 24px;
+      justify-content: space-between; align-items: center;
+      max-width: 1100px; margin: 0 auto;
+    }
+    .footer-left p { font-size: 13px; color: var(--muted); margin-top: 6px; }
+    .footer-links { display: flex; gap: 24px; flex-wrap: wrap; }
+    .footer-links a { font-size: 13px; color: var(--muted); text-decoration: none; }
+    .footer-links a:hover { color: var(--clarity); }
+
+    /* ── SOS BANNER ── */
+    .sos-banner {
+      background: rgba(183,204,185,.06); border: 1px solid rgba(183,204,185,.12);
+      border-radius: 16px; padding: 24px 32px; margin-top: 56px;
+      display: flex; align-items: center; gap: 20px; flex-wrap: wrap;
+    }
+    .sos-banner strong { color: var(--green); font-size: 16px; }
+    .sos-banner p { font-size: 14px; color: var(--muted); flex: 1; min-width: 200px; }
+    .sos-btn {
+      background: var(--green); color: var(--bg); padding: 10px 24px;
+      border-radius: 100px; font-size: 14px; font-weight: 700; text-decoration: none; white-space: nowrap;
+    }
+
+    @media(max-width:768px) {
+      nav { padding: 16px 20px; }
+      .nav-links { display: none; }
+      .section { padding: 64px var(--margin); }
+      footer { padding: 36px var(--margin); }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <span class="nav-logo">Aera</span>
+  <div class="nav-links">
+    <a href="#funcionalidades">Funcionalidades</a>
+    <a href="#como-funciona">Como funciona</a>
+    <a href="#premium">Premium</a>
+    <a href="/privacidade">Privacidade</a>
+  </div>
+  <a href="#download" class="nav-cta">Baixar grátis</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-badge"><span></span> Bem-estar emocional</div>
+  <h1>Seu tempo<br/><em>emocional</em><br/>importa</h1>
+  <p class="hero-sub">Check-ins diários, sessões guiadas baseadas em TCC e insights sobre seus padrões. Em 8 semanas, você se conhece melhor.</p>
+  <div class="hero-actions">
+    <a href="#download" class="btn-primary">↓ Disponível em breve</a>
+    <a href="#como-funciona" class="btn-ghost">Saiba mais</a>
+  </div>
+  <div class="store-badges" id="download">
+    <a href="#" class="store-badge">
+      <span>🍎</span>
+      <div><strong>App Store</strong>Em breve</div>
+    </a>
+    <a href="#" class="store-badge">
+      <span>🤖</span>
+      <div><strong>Google Play</strong>Em breve</div>
+    </a>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="section" id="funcionalidades">
+  <div class="section-label">Funcionalidades</div>
+  <h2>Tudo que você precisa<br/>para cuidar de si</h2>
+  <p>Projetado para quem quer desenvolver inteligência emocional com consistência — sem pressão, sem julgamento.</p>
+
+  <div class="features-grid">
+    <div class="feature-card">
+      <div class="feature-icon">🌿</div>
+      <h3>Check-in diário</h3>
+      <p>8 emoções, 3 dimensões internas. Menos de 2 minutos por dia para registrar como você realmente está.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🗺️</div>
+      <h3>Trilha de 8 semanas</h3>
+      <p>Sessões guiadas baseadas em Terapia Cognitivo-Comportamental, com áudio e micro-ações práticas.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">📊</div>
+      <h3>Insights automáticos</h3>
+      <p>O app detecta padrões emocionais ao longo do tempo e te mostra o que está por trás das suas oscilações.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🔒</div>
+      <h3>Diário criptografado</h3>
+      <p>Seus dados emocionais são criptografados com AES-256. Ninguém além de você tem acesso — nem nós.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🆘</div>
+      <h3>Botão SOS</h3>
+      <p>Acesso ao CVV (188) em menos de 2 toques, com exercícios de crise disponíveis a qualquer momento.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🔔</div>
+      <h3>Lembretes gentis</h3>
+      <p>Notificações personalizáveis — você escolhe o horário. Nunca punitivos, sempre acolhedores.</p>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section" id="como-funciona" style="background:var(--surface);border-radius:32px;max-width:100%;padding:80px 48px;">
+  <div style="max-width:1100px;margin:0 auto;">
+    <div class="section-label">Como funciona</div>
+    <h2>Três passos.<br/>Uma jornada.</h2>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">01 — Diariamente</div>
+        <h3>Faça seu check-in</h3>
+        <p>Selecione como você está emocionalmente. O app registra e analisa seus padrões ao longo do tempo.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">02 — Semanalmente</div>
+        <h3>Siga a trilha</h3>
+        <p>Sessões guiadas em áudio com técnicas de TCC, meditação e exercícios práticos para o dia a dia.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">03 — Mensalmente</div>
+        <h3>Veja seus insights</h3>
+        <p>O app identifica seus padrões emocionais e mostra o progresso real da sua jornada.</p>
+      </div>
+    </div>
+
+    <div class="sos-banner">
+      <strong>CVV 188</strong>
+      <p>Se você está passando por um momento difícil, o Centro de Valorização da Vida atende 24h por dia, de forma gratuita e sigilosa.</p>
+      <a href="tel:188" class="sos-btn">Ligar 188</a>
+    </div>
+  </div>
+</section>
+
+<!-- PREMIUM -->
+<section class="section" id="premium">
+  <div class="section-label">Aera+</div>
+  <h2>Gratuito para sempre.<br/>Premium para ir mais fundo.</h2>
+  <p>O essencial é sempre grátis. O Aera+ desbloqueia a trilha completa e os insights avançados.</p>
+
+  <div class="premium-card">
+    <div>
+      <div class="premium-title">Aera<span>+</span></div>
+      <p class="premium-desc">A experiência completa para quem quer se conhecer de verdade em 8 semanas.</p>
+      <ul class="premium-list">
+        <li>Trilha guiada completa (8 semanas)</li>
+        <li>Sessões de áudio ilimitadas</li>
+        <li>Insights avançados com análise de padrões</li>
+        <li>Exportação completa dos seus dados</li>
+        <li>Suporte prioritário</li>
+      </ul>
+    </div>
+    <div class="plans">
+      <div class="plan">
+        <div class="plan-label">Mensal</div>
+        <div class="plan-price">R$ 19,90 <span>/ mês</span></div>
+        <a href="#download" class="btn-plan">Começar</a>
+      </div>
+      <div class="plan featured">
+        <div class="plan-label">Anual</div>
+        <div class="plan-price">R$ 149,90 <span>/ ano</span></div>
+        <div class="plan-savings">★ Economize 37% — R$ 12,49/mês</div>
+        <a href="#download" class="btn-plan">Começar</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECURITY -->
+<section class="section">
+  <div class="section-label">Privacidade &amp; Segurança</div>
+  <h2>Seus dados são<br/>exclusivamente seus.</h2>
+  <p>Em conformidade com a LGPD. Seus dados emocionais nunca são vendidos ou compartilhados.</p>
+
+  <div class="safety-grid">
+    <div class="safety-item">
+      <h4>🔐 AES-256</h4>
+      <p>Criptografia de nível bancário em todos os dados emocionais.</p>
+    </div>
+    <div class="safety-item">
+      <h4>📤 Exportação</h4>
+      <p>Você pode exportar todos os seus dados a qualquer momento.</p>
+    </div>
+    <div class="safety-item">
+      <h4>🗑️ Exclusão</h4>
+      <p>Deletar conta remove permanentemente todos os seus dados.</p>
+    </div>
+    <div class="safety-item">
+      <h4>⚖️ LGPD</h4>
+      <p>Total conformidade com a Lei Geral de Proteção de Dados.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-left">
+    <strong style="font-size:18px;color:var(--clarity)">Aera</strong>
+    <p>© 2026 HIMPERYO — CNPJ 50.204.912/0001-53</p>
+    <p>São Félix do Xingu, PA — Brasil</p>
+  </div>
+  <div class="footer-links">
+    <a href="/privacidade">Política de Privacidade</a>
+    <a href="/termos">Termos de Uso</a>
+    <a href="/suporte">Suporte</a>
+    <a href="mailto:contato@appaera.com">contato@appaera.com</a>
+  </div>
+</footer>
+
+</body>
+</html>

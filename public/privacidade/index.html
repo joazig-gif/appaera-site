@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade — Aera</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    :root{--bg:#031425;--surface:#0b1d2d;--green:#b7ccb9;--gold:#e9c176;--clarity:#d2e4fb;--muted:rgba(210,228,251,.55)}
+    body{background:var(--bg);color:var(--clarity);font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.7}
+    nav{padding:20px 48px;border-bottom:1px solid rgba(183,204,185,.08);display:flex;align-items:center;justify-content:space-between}
+    nav a{color:var(--clarity);text-decoration:none;font-weight:600;font-size:18px}
+    nav span{font-size:13px;color:var(--muted)}
+    .container{max-width:720px;margin:0 auto;padding:64px 24px 96px}
+    .label{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);margin-bottom:12px}
+    h1{font-size:40px;font-weight:700;letter-spacing:-1px;line-height:1.15;margin-bottom:8px}
+    .updated{font-size:13px;color:var(--muted);margin-bottom:48px}
+    h2{font-size:20px;font-weight:600;color:var(--clarity);margin:40px 0 14px;padding-top:8px;border-top:1px solid rgba(183,204,185,.08)}
+    p{font-size:15px;color:var(--muted);margin-bottom:16px}
+    ul{padding-left:20px;margin-bottom:16px}
+    li{font-size:15px;color:var(--muted);margin-bottom:8px}
+    strong{color:var(--clarity)}
+    a{color:var(--green)}
+    .highlight{background:rgba(183,204,185,.06);border:1px solid rgba(183,204,185,.12);border-radius:12px;padding:20px 24px;margin:24px 0}
+    .highlight p{margin:0;font-size:14px}
+    footer{border-top:1px solid rgba(183,204,185,.08);padding:32px 24px;text-align:center;font-size:13px;color:var(--muted)}
+    @media(max-width:600px){nav{padding:16px 20px}.container{padding:48px 20px 80px}h1{font-size:30px}}
+  </style>
+</head>
+<body>
+<nav>
+  <a href="/">Aera</a>
+  <span>Política de Privacidade</span>
+</nav>
+
+<div class="container">
+  <div class="label">Legal</div>
+  <h1>Política de Privacidade</h1>
+  <p class="updated">Última atualização: abril de 2026</p>
+
+  <div class="highlight">
+    <p><strong>Resumo:</strong> Seus dados emocionais são criptografados com AES-256 e nunca são vendidos ou compartilhados com terceiros. Você pode exportar ou deletar tudo a qualquer momento.</p>
+  </div>
+
+  <h2>1. Quem somos</h2>
+  <p>O Aera é desenvolvido por <strong>J &amp; M COMERCIO DE LIVROS E SERVICOS DE CONSULTORIA LTDA</strong> (HIMPERYO), inscrita no CNPJ <strong>50.204.912/0001-53</strong>, com sede em Av. Rio Xingu, 113 — São Félix do Xingu/PA, CEP 68380-000.</p>
+  <p>Para questões relacionadas à privacidade: <a href="mailto:contato@appaera.com">contato@appaera.com</a></p>
+
+  <h2>2. Dados que coletamos</h2>
+  <p>Coletamos apenas os dados necessários para o funcionamento do app:</p>
+  <ul>
+    <li><strong>Dados de cadastro:</strong> endereço de e-mail e nome de exibição</li>
+    <li><strong>Dados de saúde emocional:</strong> emoções, intensidades, dimensões do check-in, reflexões do diário e respostas das sessões</li>
+    <li><strong>Dados de uso:</strong> progresso na trilha, streak, semana atual</li>
+    <li><strong>Dados técnicos:</strong> token de notificação push (apenas para envio de lembretes)</li>
+  </ul>
+  <p><strong>Não coletamos:</strong> localização, contatos, câmera (exceto foto de perfil opcional), dados de pagamento (processados diretamente pela Apple/Google).</p>
+
+  <h2>3. Como usamos seus dados</h2>
+  <ul>
+    <li>Fornecer as funcionalidades do app (check-ins, trilha, insights)</li>
+    <li>Enviar notificações de lembrete (somente se ativadas por você)</li>
+    <li>Gerar insights sobre seus padrões emocionais</li>
+    <li>Manter a segurança e prevenir fraudes</li>
+  </ul>
+  <p>Seus dados emocionais <strong>nunca são usados para publicidade, treinamento de IA ou compartilhados com terceiros</strong>.</p>
+
+  <h2>4. Criptografia e segurança</h2>
+  <p>Todos os dados de saúde emocional (emoções, intensidades, reflexões, respostas de sessão) são criptografados com <strong>AES-256</strong> antes de serem armazenados. A chave de criptografia é gerenciada via Supabase Vault e nunca é exposta.</p>
+  <p>A transmissão de dados usa TLS 1.3. Credenciais de autenticação são armazenadas de forma segura via Expo SecureStore.</p>
+
+  <h2>5. Compartilhamento de dados</h2>
+  <p>Seus dados pessoais <strong>não são vendidos, alugados ou compartilhados</strong> com terceiros para fins comerciais.</p>
+  <p>Utilizamos os seguintes fornecedores de infraestrutura, sujeitos a acordos de proteção de dados:</p>
+  <ul>
+    <li><strong>Supabase Inc.</strong> — armazenamento de dados (servidores na AWS)</li>
+    <li><strong>Apple / Google</strong> — pagamentos (processados diretamente pelas lojas)</li>
+    <li><strong>Expo (Expo Inc.)</strong> — push notifications</li>
+  </ul>
+
+  <h2>6. Seus direitos (LGPD — Art. 18)</h2>
+  <p>Como titular dos dados, você tem direito a:</p>
+  <ul>
+    <li><strong>Acesso:</strong> consultar quais dados temos sobre você</li>
+    <li><strong>Exportação:</strong> baixar todos os seus dados em formato legível (disponível no app, em Perfil → Privacidade)</li>
+    <li><strong>Correção:</strong> atualizar dados incorretos</li>
+    <li><strong>Exclusão:</strong> deletar permanentemente todos os seus dados (disponível no app, em Perfil → Excluir conta)</li>
+    <li><strong>Portabilidade:</strong> receber seus dados em formato estruturado</li>
+    <li><strong>Revogação de consentimento:</strong> retirar consentimentos anteriores</li>
+  </ul>
+  <p>Para exercer seus direitos, acesse as configurações do app ou entre em contato: <a href="mailto:contato@appaera.com">contato@appaera.com</a></p>
+
+  <h2>7. Retenção de dados</h2>
+  <p>Mantemos seus dados enquanto sua conta estiver ativa. Ao excluir a conta, todos os dados pessoais e emocionais são removidos permanentemente dentro de <strong>30 dias</strong>.</p>
+  <p>Logs técnicos anonimizados podem ser mantidos por até 90 dias para segurança.</p>
+
+  <h2>8. Crianças</h2>
+  <p>O Aera não é direcionado a menores de 12 anos. Não coletamos intencionalmente dados de crianças. Se tomarmos conhecimento de coleta inadequada, os dados serão removidos imediatamente.</p>
+
+  <h2>9. Cookies e rastreamento</h2>
+  <p>O app mobile não utiliza cookies. O website (appaera.com) pode usar cookies essenciais para funcionamento. Não utilizamos rastreadores de publicidade.</p>
+
+  <h2>10. Alterações nesta política</h2>
+  <p>Notificaremos sobre alterações relevantes via notificação no app ou e-mail. O uso contínuo após a notificação implica aceitação das alterações.</p>
+
+  <h2>11. Contato</h2>
+  <p>Encarregado de Proteção de Dados (DPO):<br/>
+  <strong>J &amp; M COMERCIO DE LIVROS E SERVICOS DE CONSULTORIA LTDA</strong><br/>
+  <a href="mailto:contato@appaera.com">contato@appaera.com</a><br/>
+  Av. Rio Xingu, 113 — São Félix do Xingu/PA, CEP 68380-000</p>
+</div>
+
+<footer>
+  © 2026 HIMPERYO — CNPJ 50.204.912/0001-53 &nbsp;·&nbsp;
+  <a href="/">appaera.com</a> &nbsp;·&nbsp;
+  <a href="/termos">Termos de Uso</a> &nbsp;·&nbsp;
+  <a href="/suporte">Suporte</a>
+</footer>
+</body>
+</html>
